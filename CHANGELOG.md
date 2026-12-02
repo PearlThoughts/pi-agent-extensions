@@ -4,6 +4,13 @@ All notable changes to this project are documented here. Release dates match the
 
 ## [Unreleased]
 
+### Added
+- Added optional before-prompt workflow SDK child observation with actual session IDs, immutable run ancestry, metadata-only monitor discovery, and bounded observer cleanup. Preserved cached resume, retries, model and tool routing, and background results.
+- Added synthetic workflow/monitor integration against installed Pi 1.5.0 and compatibility prerelease validation in the changelog CLI.
+
+### Changed
+- Pinned Pi development packages to the validated 1.5.0 runtime. This maintained compatibility build retains the upstream MIT license and author attribution.
+
 ## [0.5.6] - 2026-10-16
 
 ### Fixed
