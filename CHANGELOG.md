@@ -4,8 +4,6 @@ All notable changes to this project are documented here. Release dates match the
 
 ## [Unreleased]
 
-## [0.5.6-pt.1] - 2026-11-09
-
 ### Added
 - Added optional before-prompt workflow SDK child observation with actual session IDs, immutable run ancestry, metadata-only monitor discovery, and bounded observer cleanup. Preserved cached resume, retries, model and tool routing, and background results.
 - Added synthetic workflow/monitor integration against installed Pi 1.5.0 and compatibility prerelease validation in the changelog CLI.
@@ -13,6 +11,7 @@ All notable changes to this project are documented here. Release dates match the
 ### Changed
 - Pinned Pi development packages to the validated 1.5.0 runtime. This maintained compatibility build retains the upstream MIT license and author attribution.
 
+## [0.5.6] - 2026-10-16
 
 ### Fixed
 - Fixed a `cwd-history` race that could crash `pi --mode rpc` and T3 Code with `pi acp` during session replacement (#62). Custom editor history now runs only in terminal mode. Pending history loads are invalidated on shutdown, and late failures no longer terminate Pi.
